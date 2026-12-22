@@ -1,0 +1,241 @@
+domain,cohort,path,final_url,redirects,status,validators,etag_kind,etag_stable,body_stable,inm_status,inm_body_bytes,inm_304_has_etag,ims_status,control_status,last_modified_valid,last_modified_age_s,cache_control,content_encoding,body_bytes,outcome
+openai.com,ai-dev,/,https://openai.com/,0,200,none,none,,false,,,,,200,,,"public, max-age=0, must-revalidate",br,446700,no-validator
+openai.com,ai-dev,/robots.txt,https://openai.com/robots.txt,0,200,etag+last-modified,weak,true,true,304,0,true,304,200,yes,10916506,"public, max-age=0, must-revalidate",br,98,revalidates
+anthropic.com,ai-dev,/,https://www.anthropic.com/,1,200,none,none,,true,,,,,200,,,"s-maxage=150, stale-while-revalidate=31535850",br,182264,no-validator
+anthropic.com,ai-dev,/robots.txt,https://www.anthropic.com/robots.txt,1,200,none,none,,true,,,,,200,,,"public, max-age=14400",gzip,71,no-validator
+github.com,ai-dev,/,https://github.com/,0,200,etag,weak,true,false,304,0,true,,200,,,"max-age=0, private, must-revalidate",gzip,532501,revalidates
+github.com,ai-dev,/robots.txt,https://github.com/robots.txt,0,200,etag+last-modified,weak,false,true,200,30190,,200,200,yes,1142,,gzip,30190,validator-ignored
+cloudflare.com,ai-dev,/,https://www.cloudflare.com/,1,200,none,none,,true,,,,,200,,,max-age=10,br,1374890,no-validator
+cloudflare.com,ai-dev,/robots.txt,https://www.cloudflare.com/robots.txt,1,200,etag,weak,true,true,200,1099,,,200,,,"public, max-age=0, must-revalidate",br,1099,validator-ignored
+vercel.com,ai-dev,/,https://vercel.com/,0,200,etag,weak,true,true,304,0,true,,200,,,"public, max-age=0, must-revalidate",br,617792,revalidates
+vercel.com,ai-dev,/robots.txt,https://vercel.com/robots.txt,0,200,etag+last-modified,strong,true,true,304,0,true,304,200,yes,1527,"public, max-age=0, must-revalidate",identity,795,revalidates
+stripe.com,ai-dev,/,https://stripe.com/,0,200,none,none,,false,,,,,200,,,,gzip,450909,no-validator
+stripe.com,ai-dev,/robots.txt,https://stripe.com/robots.txt,0,200,none,none,,true,,,,,200,,,,gzip,643,no-validator
+supabase.com,ai-dev,/,https://supabase.com/,0,200,etag,weak,true,true,304,0,true,,200,,,"public, max-age=0, must-revalidate",br,388139,revalidates
+supabase.com,ai-dev,/robots.txt,https://supabase.com/robots.txt,0,200,etag+last-modified,strong,true,true,304,0,true,304,200,yes,8907,"public, max-age=0, must-revalidate",identity,121,revalidates
+astro.build,ai-dev,/,https://astro.build/,0,200,etag,weak,true,true,304,0,true,,200,,,"public, max-age=0, must-revalidate",gzip,318950,revalidates
+astro.build,ai-dev,/robots.txt,https://astro.build/robots.txt,0,200,etag,weak,true,true,304,0,true,,200,,,"public, max-age=0, must-revalidate",gzip,120,revalidates
+nextjs.org,ai-dev,/,https://nextjs.org/,0,200,etag,weak,true,true,304,0,true,,200,,,"public, max-age=0, must-revalidate",br,269164,revalidates
+nextjs.org,ai-dev,/robots.txt,https://nextjs.org/robots.txt,0,404,none,none,,,,,,,,,,,,116127,not-testable-http-404
+huggingface.co,ai-dev,/,https://huggingface.co/,0,200,etag,weak,true,true,304,0,true,,200,,,,br,183065,revalidates
+huggingface.co,ai-dev,/robots.txt,https://huggingface.co/robots.txt,0,200,etag+last-modified,strong,true,true,304,0,true,304,200,yes,235,,identity,68,revalidates
+linear.app,ai-dev,/,https://linear.app/,0,200,none,none,,true,,,,,200,,,"s-maxage=1800, stale-while-revalidate",br,780808,no-validator
+linear.app,ai-dev,/robots.txt,https://linear.app/robots.txt,0,200,etag+last-modified,weak,true,true,200,107,,200,200,yes,4346,"public, max-age=0",br,107,validator-ignored
+figma.com,ai-dev,/,https://www.figma.com/,1,200,etag,weak,true,true,304,0,true,,200,,,"public,max-age=30,stale-if-error=172800",br,2136222,revalidates
+figma.com,ai-dev,/robots.txt,https://www.figma.com/robots.txt,1,200,none,none,,true,,,,,200,,,"public,max-age=0,must-revalidate",br,416623,no-validator
+notion.so,ai-dev,/,https://www.notion.com/,2,200,none,none,,false,,,,,200,,,"public, max-age=0",gzip,327311,no-validator
+notion.so,ai-dev,/robots.txt,https://www.notion.so/robots.txt,1,200,etag,weak,true,true,304,0,true,,200,,,,br,1136,revalidates
+datadoghq.com,ai-dev,/,https://www.datadoghq.com/,1,200,etag+last-modified,weak,true,true,304,0,true,304,200,yes,29087,"public, proxy-revalidate, max-age=0",br,282107,revalidates
+datadoghq.com,ai-dev,/robots.txt,https://www.datadoghq.com/robots.txt,1,200,etag+last-modified,strong,true,true,304,0,true,304,200,yes,1278943,"max-age=31536000, immutable, no-transform, public",identity,525,revalidates
+mongodb.com,ai-dev,/,https://www.mongodb.com/,1,200,none,none,,true,,,,,200,,,"public, max-age=0, s-maxage=300, stale-while-revalidate=60, stale-if-error=600",gzip,1292403,no-validator
+mongodb.com,ai-dev,/robots.txt,https://www.mongodb.com/robots.txt,1,200,etag+last-modified,weak,true,true,200,2859,,200,200,yes,294121,"public, max-age=0",gzip,2859,validator-ignored
+docker.com,ai-dev,/,https://www.docker.com/,1,200,none,none,,true,,,,,200,,,"public, max-age=604800",gzip,403291,no-validator
+docker.com,ai-dev,/robots.txt,https://www.docker.com/robots.txt,1,200,etag+last-modified,weak,true,true,304,0,true,304,200,yes,1730032,max-age=31622400,identity,1055,revalidates
+shopify.dev,ai-dev,/,https://shopify.dev/docs,1,200,etag,weak,true,true,304,0,true,,200,,,"private, max-age=300, stale-while-revalidate=30",gzip,365543,revalidates
+shopify.dev,ai-dev,/robots.txt,https://shopify.dev/robots.txt,0,200,etag,weak,true,true,304,0,true,,200,,,"public, max-age=3600, stale-while-revalidate=82800",gzip,2170,revalidates
+developer.mozilla.org,ai-dev,/,https://developer.mozilla.org/en-US/,1,200,etag+last-modified,strong,true,true,304,0,true,304,200,yes,20651,"public, max-age=3600",br,120453,revalidates
+developer.mozilla.org,ai-dev,/robots.txt,https://developer.mozilla.org/robots.txt,0,200,etag+last-modified,strong,true,true,304,0,true,304,200,yes,6636301,"public, max-age=3600",br,119,revalidates
+tailwindcss.com,ai-dev,/,https://tailwindcss.com/,0,200,etag,weak,true,true,304,0,true,,200,,,"public, max-age=0, must-revalidate",br,878001,revalidates
+tailwindcss.com,ai-dev,/robots.txt,https://tailwindcss.com/robots.txt,0,404,none,none,,,,,,,,,,,,133683,not-testable-http-404
+cursor.com,ai-dev,/,https://cursor.com/,0,200,none,none,,false,,,,,200,,,"private, no-cache",br,252759,no-validator
+cursor.com,ai-dev,/robots.txt,https://cursor.com/robots.txt,0,200,etag+last-modified,weak,true,true,304,0,true,304,200,yes,5236,"public, max-age=0, must-revalidate",br,1133,revalidates
+hubspot.com,saas,/,https://www.hubspot.com/,1,200,last-modified,none,,false,,,,200,200,yes,47363,"s-maxage=36000, max-age=5",br,690037,validator-ignored
+hubspot.com,saas,/robots.txt,https://www.hubspot.com/robots.txt,1,200,etag+last-modified,weak,true,true,200,12606,,200,200,yes,7129674,"s-maxage=36000, max-age=5",br,12606,validator-ignored
+ahrefs.com,saas,/,https://ahrefs.com/,0,200,last-modified,none,,false,,,,200,200,yes,5649,"public, max-age=900, must-revalidate",gzip,964936,validator-ignored
+ahrefs.com,saas,/robots.txt,https://ahrefs.com/robots.txt,0,200,etag+last-modified,weak,true,true,304,0,true,304,200,yes,5993,"max-age=31536000, public",gzip,862,revalidates
+semrush.com,saas,/,https://www.semrush.com/,1,200,none,none,,false,,,,,200,,,no-cache,br,177574,no-validator
+semrush.com,saas,/robots.txt,https://www.semrush.com/robots.txt,1,200,etag+last-modified,weak,true,true,304,0,true,304,200,yes,79302,"max-age=3600,public",br,3599,revalidates
+moz.com,saas,/,https://moz.com/,0,200,last-modified,none,,false,,,,304,200,yes,1418959,"public, max-age=3600",br,166482,revalidates
+moz.com,saas,/robots.txt,https://moz.com/robots.txt,0,200,none,none,,true,,,,,200,,,"public, max-age=300",br,1207,no-validator
+sparktoro.com,saas,/,https://sparktoro.com/,0,200,last-modified,none,,true,,,,304,200,yes,305145,"public, max-age=25200",br,70492,revalidates
+sparktoro.com,saas,/robots.txt,https://sparktoro.com/robots.txt,0,200,etag+last-modified,weak,true,true,304,0,true,304,200,yes,305495,,br,267,revalidates
+webflow.com,saas,/,https://webflow.com/,0,200,last-modified,none,,true,,,,304,200,yes,28359,,gzip,617779,revalidates
+webflow.com,saas,/robots.txt,https://webflow.com/robots.txt,0,200,last-modified,none,,true,,,,304,200,yes,35551,,gzip,314,revalidates
+framer.com,saas,/,https://www.framer.com/,1,200,etag+last-modified,strong,true,true,304,0,true,200,200,yes,51780,"public, max-age=0, must-revalidate",br,1845920,revalidates
+framer.com,saas,/robots.txt,https://framer.com/robots.txt,0,200,none,none,,true,,,,,200,,,"private, no-store",br,29,no-validator
+mailchimp.com,saas,/,https://mailchimp.com/,0,200,none,none,,false,,,,,200,,,,gzip,445988,no-validator
+mailchimp.com,saas,/robots.txt,https://mailchimp.com/robots.txt,0,200,etag+last-modified,strong,true,true,200,101,,304,200,yes,13282,max-age=84217,gzip,101,304-on-last-modified-only
+intercom.com,saas,/,https://www.intercom.com/,1,200,none,none,,false,,,,,200,,,"private, no-cache, no-store, max-age=0, must-revalidate",br,1735933,no-validator
+intercom.com,saas,/robots.txt,https://www.intercom.com/robots.txt,1,200,etag+last-modified,weak,true,true,304,0,true,304,200,yes,49029,"public, max-age=0, must-revalidate",br,325,revalidates
+zendesk.com,saas,/,https://www.zendesk.com/,1,200,last-modified,none,,true,,,,304,200,yes,334,"public, max-age=3600",br,925573,revalidates
+zendesk.com,saas,/robots.txt,https://www.zendesk.com/robots.txt,1,200,etag+last-modified,strong,true,true,304,0,true,304,200,yes,304029,"public, max-age=3600",gzip,1028,revalidates
+asana.com,saas,/,https://asana.com/,0,200,etag,weak,false,false,200,902624,,,200,,,"private, max-age=0, must-revalidate",br,964125,validator-ignored
+asana.com,saas,/robots.txt,https://asana.com/robots.txt,0,200,etag,weak,true,true,304,0,true,,200,,,"public,max-age=0,must-revalidate",br,1746,revalidates
+atlassian.com,saas,/,https://www.atlassian.com/,1,200,none,none,,false,,,,,200,,,"max-age=0, stale-if-error=0, no-cache=""Set-Cookie""",br,1869766,no-validator
+atlassian.com,saas,/robots.txt,https://www.atlassian.com/robots.txt,1,200,etag+last-modified,weak,true,true,304,0,true,304,200,yes,25773,,br,1292,revalidates
+slack.com,saas,/,https://slack.com/,0,200,none,none,,false,,,,,200,,,,br,255099,no-validator
+slack.com,saas,/robots.txt,https://slack.com/robots.txt,0,200,last-modified,none,,true,,,,200,200,yes,69096,,br,528,validator-ignored
+dropbox.com,saas,/,https://www.dropbox.com/,1,200,none,none,,false,,,,,200,,,"no-cache, no-store",gzip,547413,no-validator
+dropbox.com,saas,/robots.txt,https://www.dropbox.com/robots.txt,1,200,none,none,,true,,,,,200,,,"no-cache, no-store",gzip,816,no-validator
+zapier.com,saas,/,https://zapier.com/,0,200,etag,weak,false,false,304,0,true,,200,,,"public, max-age=0, must-revalidate",br,580538,revalidates
+zapier.com,saas,/robots.txt,https://zapier.com/robots.txt,0,200,none,none,,true,,,,,200,,,,br,1977,no-validator
+airtable.com,saas,/,https://www.airtable.com/,1,200,none,none,,true,,,,,200,,,"private, no-cache, no-store, max-age=0, must-revalidate",br,394202,no-validator
+airtable.com,saas,/robots.txt,https://airtable.com/robots.txt,0,200,etag,weak,true,true,200,506,,,200,,,86400000,identity,506,validator-ignored
+canva.com,saas,/,https://www.canva.com/,1,403,none,none,,,,,,,,,,,,754946,not-testable-http-403
+canva.com,saas,/robots.txt,https://www.canva.com/robots.txt,1,200,none,none,,true,,,,,200,,,"public, max-age=432000",br,6593,no-validator
+posthog.com,saas,/,https://posthog.com/,0,200,etag+last-modified,weak,true,true,304,0,true,304,200,yes,9259,"public, max-age=0, must-revalidate",br,1936723,revalidates
+posthog.com,saas,/robots.txt,https://posthog.com/robots.txt,0,200,etag+last-modified,strong,true,true,304,0,true,304,200,yes,9257,"public, max-age=0, must-revalidate",identity,54,revalidates
+sentry.io,saas,/,https://sentry.io/welcome/,1,200,none,none,,false,,,,,200,,,"public, max-age=0, must-revalidate",br,1119625,no-validator
+sentry.io,saas,/robots.txt,https://sentry.io/robots.txt,0,200,none,none,,true,,,,,200,,,"max-age=3600, public",identity,140,no-validator
+resend.com,saas,/,https://resend.com/,0,200,etag,weak,true,true,304,0,true,,200,,,"public, max-age=0, must-revalidate",br,613883,revalidates
+resend.com,saas,/robots.txt,https://resend.com/robots.txt,0,200,etag+last-modified,strong,true,true,304,0,true,304,200,yes,23986,"public, max-age=0, must-revalidate",identity,143,revalidates
+nytimes.com,news,/,https://www.nytimes.com/,1,403,none,none,,,,,,,,,,,,774,not-testable-http-403
+nytimes.com,news,/robots.txt,https://www.nytimes.com/robots.txt,1,200,last-modified,none,,true,,,,304,200,yes,305184,max-age=0,gzip,8923,revalidates
+theguardian.com,news,/,https://www.theguardian.com/us,2,200,etag,weak,true,true,200,1534017,,,200,,,"max-age=60, stale-while-revalidate=6, stale-if-error=864000, private",gzip,1533933,validator-ignored
+theguardian.com,news,/robots.txt,https://www.theguardian.com/robots.txt,1,200,etag+last-modified,strong,true,true,304,0,true,304,200,yes,71280,"max-age=300, private",identity,2873,revalidates
+bbc.com,news,/,https://www.bbc.com/,1,200,etag,strong,true,true,200,668587,,,200,,,"private, stale-if-error=90, stale-while-revalidate=30, max-age=0, must-revalidate",gzip,668587,validator-ignored
+bbc.com,news,/robots.txt,https://www.bbc.com/robots.txt,1,200,none,none,,true,,,,,200,,,"max-age=3600, public, stale-if-error=86400, stale-while-revalidate=600",gzip,6302,no-validator
+reuters.com,news,/,https://www.reuters.com/,1,401,none,none,,,,,,,,,,,,774,not-testable-http-401
+reuters.com,news,/robots.txt,https://www.reuters.com/robots.txt,1,200,etag+last-modified,weak,true,true,200,5190,,200,200,yes,91,"private, max-age=29",gzip,5190,validator-ignored
+apnews.com,news,/,https://apnews.com/,0,403,none,none,,,,,,,,,,,,5663,not-testable-http-403
+apnews.com,news,/robots.txt,https://apnews.com/robots.txt,0,200,last-modified,none,,true,,,,304,200,yes,482037,"public, max-age=30, s-maxage=31536005",gzip,1419,revalidates
+washingtonpost.com,news,/,,0,error:ERR_HTTP2_STREAM_ERROR,none,none,,,,,,,,,,,,0,not-testable-error:ERR_HTTP2_STREAM_ERROR
+washingtonpost.com,news,/robots.txt,https://www.washingtonpost.com/robots.txt,1,200,etag+last-modified,weak,true,true,200,5804,,304,200,yes,389329,max-age=137,gzip,5804,304-on-last-modified-only
+bloomberg.com,news,/,https://www.bloomberg.com/,1,403,none,none,,,,,,,,,,,,13856,not-testable-http-403
+bloomberg.com,news,/robots.txt,https://www.bloomberg.com/robots.txt,1,200,etag+last-modified,strong,true,true,304,0,true,304,200,yes,292420,"public, max-age=5",br,8033,revalidates
+forbes.com,news,/,https://forbes.com/,0,403,none,none,,,,,,,,,,,,770,not-testable-http-403
+forbes.com,news,/robots.txt,https://www.forbes.com/robots.txt,1,200,etag+last-modified,weak,true,true,200,33649,,200,200,yes,1693961,"max-age=31536000, public",gzip,33649,validator-ignored
+techcrunch.com,news,/,https://techcrunch.com/,0,200,none,none,,true,,,,,200,,,"max-age=300, must-revalidate",br,424467,no-validator
+techcrunch.com,news,/robots.txt,https://techcrunch.com/robots.txt,0,200,last-modified,none,,true,,,,304,200,yes,162,"max-age=14400, must-revalidate",br,2006,revalidates
+theverge.com,news,/,https://www.theverge.com/,1,200,etag,strong,true,true,304,0,true,,200,,,"no-store,private",br,933026,revalidates
+theverge.com,news,/robots.txt,https://theverge.com/robots.txt,0,200,none,none,,true,,,,,200,,,,identity,5650,no-validator
+wired.com,news,/,https://www.wired.com/,1,200,none,none,,true,,,,,200,,,"stale-while-revalidate=60, stale-if-error=86400, s-maxage=900",br,1873059,no-validator
+wired.com,news,/robots.txt,https://www.wired.com/robots.txt,1,200,etag+last-modified,strong,true,true,304,0,true,304,200,yes,1210732,max-age=604800,identity,2419,revalidates
+arstechnica.com,news,/,https://arstechnica.com/,0,200,none,none,,false,,,,,200,,,,br,362462,no-validator
+arstechnica.com,news,/robots.txt,https://arstechnica.com/robots.txt,0,200,etag+last-modified,weak,true,true,304,0,true,304,200,yes,50375,,br,1912,revalidates
+cnn.com,news,/,https://www.cnn.com/,1,200,none,none,,true,,,,,200,,,max-age=60,br,8266310,no-validator
+cnn.com,news,/robots.txt,https://www.cnn.com/robots.txt,1,200,etag+last-modified,strong,true,true,304,0,true,304,200,yes,5247264,"max-age=3600, public",br,3704,revalidates
+npr.org,news,/,,0,error:ERR_HTTP2_STREAM_ERROR,none,none,,,,,,,,,,,,0,not-testable-error:ERR_HTTP2_STREAM_ERROR
+npr.org,news,/robots.txt,,0,error:ERR_HTTP2_STREAM_ERROR,none,none,,,,,,,,,,,,0,not-testable-error:ERR_HTTP2_STREAM_ERROR
+economist.com,news,/,https://www.economist.com/,1,403,none,none,,,,,,,,,,,,5566,not-testable-http-403
+economist.com,news,/robots.txt,https://economist.com/robots.txt,0,200,none,none,,true,,,,,200,,,,br,3259,no-validator
+ft.com,news,/,https://www.ft.com/,1,403,none,none,,,,,,,,,,,,270302,not-testable-http-403
+ft.com,news,/robots.txt,https://www.ft.com/robots.txt,1,200,none,none,,true,,,,,200,,,"max-age=7200, public",gzip,1597,no-validator
+axios.com,news,/,https://www.axios.com/,1,403,none,none,,,,,,,,,,,,5664,not-testable-http-403
+axios.com,news,/robots.txt,https://www.axios.com/robots.txt,1,200,etag+last-modified,weak,true,true,304,0,true,304,200,yes,36998,"public, max-age=0",br,645,revalidates
+substack.com,news,/,https://substack.com/,0,200,none,none,,false,,,,,200,,,"private, no-store",br,137674,no-validator
+substack.com,news,/robots.txt,https://substack.com/robots.txt,0,200,etag,weak,true,true,304,0,true,,200,,,"public, max-age=86400",br,585,revalidates
+medium.com,news,/,https://medium.com/,0,403,none,none,,,,,,,,,,,,5595,not-testable-http-403
+medium.com,news,/robots.txt,https://medium.com/robots.txt,0,200,last-modified,none,,true,,,,304,200,yes,187,"public, max-age=7200",gzip,884,revalidates
+businessinsider.com,news,/,https://www.businessinsider.com/,1,200,etag+last-modified,weak,true,true,200,615017,,200,200,yes,4703,"public, max-age=120",br,617850,validator-ignored
+businessinsider.com,news,/robots.txt,https://www.businessinsider.com/robots.txt,1,200,etag+last-modified,weak,true,true,304,0,true,304,200,yes,0,"public, max-age=120",br,2483,revalidates
+wikipedia.org,knowledge,/,https://www.wikipedia.org/,1,200,etag+last-modified,weak,true,true,304,0,true,304,200,yes,922369,"s-maxage=86400, must-revalidate, max-age=3600",gzip,122176,revalidates
+wikipedia.org,knowledge,/robots.txt,https://en.wikipedia.org/robots.txt,2,200,last-modified,none,,true,,,,304,200,yes,109486,"s-maxage=3600, must-revalidate, max-age=0",gzip,28485,revalidates
+reddit.com,knowledge,/,https://www.reddit.com/,1,200,none,none,,false,,,,,200,,,"private, no-store",identity,8397,no-validator
+reddit.com,knowledge,/robots.txt,https://www.reddit.com/robots.txt,1,200,etag+last-modified,strong,true,true,304,0,true,304,200,yes,78079637,"private, max-age=3600",identity,538,revalidates
+stackoverflow.com,knowledge,/,https://stackoverflow.com/questions,1,403,none,none,,,,,,,,,,,,5692,not-testable-http-403
+stackoverflow.com,knowledge,/robots.txt,https://stackoverflow.com/robots.txt,0,418,none,none,,,,,,,,,,,,113,not-testable-http-418
+quora.com,knowledge,/,https://quora.com/,0,403,none,none,,,,,,,,,,,,5542,not-testable-http-403
+quora.com,knowledge,/robots.txt,https://www.quora.com/robots.txt,1,200,none,none,,true,,,,,200,,,"public, max-age=14400",gzip,22774,no-validator
+britannica.com,knowledge,/,https://www.britannica.com/,1,403,none,none,,,,,,,,,,,,5552,not-testable-http-403
+britannica.com,knowledge,/robots.txt,https://www.britannica.com/robots.txt,1,200,etag+last-modified,strong,true,true,304,0,true,304,200,yes,32021797,,br,834,revalidates
+wikihow.com,knowledge,/,https://www.wikihow.com/Main-Page,2,200,last-modified,none,,true,,,,304,200,yes,2483,"s-maxage=3600, must-revalidate, max-age=0",gzip,381132,revalidates
+wikihow.com,knowledge,/robots.txt,https://www.wikihow.com/robots.txt,1,200,etag+last-modified,weak,true,true,304,0,true,304,200,yes,30666214,max-age=2592000,gzip,4743,revalidates
+imdb.com,knowledge,/,https://www.imdb.com/,1,202,none,none,,,,,,,,,,,,1997,not-testable-http-202
+imdb.com,knowledge,/robots.txt,https://www.imdb.com/robots.txt,1,200,etag+last-modified,strong,true,true,304,0,true,304,200,yes,77411,,identity,1992,revalidates
+goodreads.com,knowledge,/,https://www.goodreads.com/,1,200,etag,weak,false,false,200,55799,,,200,,,"max-age=0, private, must-revalidate",gzip,55435,validator-ignored
+goodreads.com,knowledge,/robots.txt,https://www.goodreads.com/robots.txt,1,200,etag,weak,true,true,304,0,true,,200,,,"max-age=0, private, must-revalidate",gzip,2647,revalidates
+arxiv.org,knowledge,/,https://arxiv.org/,0,200,none,none,,true,,,,,200,,,,identity,37290,no-validator
+arxiv.org,knowledge,/robots.txt,https://arxiv.org/robots.txt,0,200,etag+last-modified,strong,true,true,304,0,true,304,200,yes,113743241,,gzip,5854,revalidates
+nature.com,knowledge,/,https://www.nature.com/?error=cookies_not_supported&code=ec4d94af-ad64-43cf-9dcc-8ea7487a677b,5,200,etag,strong,false,false,200,235996,,,200,,,"private, must-revalidate",gzip,235996,validator-ignored
+nature.com,knowledge,/robots.txt,https://www.nature.com/robots.txt,1,200,etag,strong,true,true,304,0,true,,200,,,,gzip,2780,revalidates
+nih.gov,knowledge,/,https://www.nih.gov/,1,403,none,none,,,,,,,,,,,,919,not-testable-http-403
+nih.gov,knowledge,/robots.txt,https://www.nih.gov/robots.txt,1,403,none,none,,,,,,,,,,,,919,not-testable-http-403
+cdc.gov,knowledge,/,https://www.cdc.gov/index.html,2,200,none,none,,true,,,,,200,,,,gzip,60037,no-validator
+cdc.gov,knowledge,/robots.txt,https://www.cdc.gov/robots.txt,1,200,etag+last-modified,strong,true,true,200,1699,,304,200,yes,50682756,,gzip,1699,304-on-last-modified-only
+nasa.gov,knowledge,/,https://www.nasa.gov/,1,200,none,none,,true,,,,,200,,,"max-age=300, must-revalidate",br,358366,no-validator
+nasa.gov,knowledge,/robots.txt,https://www.nasa.gov/robots.txt,1,200,none,none,,true,,,,,200,,,"max-age=300, must-revalidate",br,69,no-validator
+w3.org,knowledge,/,https://www.w3.org/,1,200,none,none,,true,,,,,200,,,"public, s-maxage=7776000",br,50623,no-validator
+w3.org,knowledge,/robots.txt,https://www.w3.org/robots.txt,1,200,etag+last-modified,strong,true,true,304,0,true,304,200,yes,6530773,"public, s-maxage=2592001",gzip,3844,revalidates
+web.dev,knowledge,/,https://web.dev/?hl=de,1,200,last-modified,none,,false,,,,200,200,yes,13037807,"no-cache, must-revalidate",gzip,138134,validator-ignored
+web.dev,knowledge,/robots.txt,https://web.dev/robots.txt,0,200,last-modified,none,,true,,,,200,200,yes,4733956,"no-cache, must-revalidate",gzip,75,validator-ignored
+searchengineland.com,knowledge,/,https://searchengineland.com/,0,403,none,none,,,,,,,,,,,,5690,not-testable-http-403
+searchengineland.com,knowledge,/robots.txt,https://searchengineland.com/robots.txt,0,403,none,none,,,,,,,,,,,,5725,not-testable-http-403
+searchenginejournal.com,knowledge,/,https://www.searchenginejournal.com/,1,200,last-modified,none,,true,,,,304,200,yes,10058,,gzip,442419,revalidates
+searchenginejournal.com,knowledge,/robots.txt,https://www.searchenginejournal.com/robots.txt,1,200,etag+last-modified,weak,true,true,304,0,true,304,200,yes,391941,,gzip,2109,revalidates
+backlinko.com,knowledge,/,https://backlinko.com/,0,200,etag,weak,true,true,304,0,true,,200,,,"public,max-age=0,must-revalidate",br,314464,revalidates
+backlinko.com,knowledge,/robots.txt,https://backlinko.com/robots.txt,0,200,etag,strong,true,true,304,0,true,,200,,,"public,max-age=0,must-revalidate",identity,418,revalidates
+yoast.com,knowledge,/,https://yoast.com/,0,200,last-modified,none,,true,,,,304,200,yes,259,"public, max-age=60409, s-maxage=60409, stale-while-revalidate=120, stale-if-error=14400",gzip,225172,revalidates
+yoast.com,knowledge,/robots.txt,https://yoast.com/robots.txt,0,200,etag+last-modified,strong,true,true,304,0,true,304,200,yes,25806710,,gzip,927,revalidates
+developers.google.com,knowledge,/,https://developers.google.com/,0,200,last-modified,none,,false,,,,200,200,yes,455926,"no-cache, must-revalidate",gzip,149629,validator-ignored
+developers.google.com,knowledge,/robots.txt,https://developers.google.com/robots.txt,0,200,last-modified,none,,true,,,,200,200,yes,4733957,"no-cache, must-revalidate",gzip,117,validator-ignored
+amazon.com,commerce,/,https://www.amazon.com/,1,200,none,none,,false,,,,,200,,,no-cache,gzip,707209,no-validator
+amazon.com,commerce,/robots.txt,https://www.amazon.com/robots.txt,1,200,etag+last-modified,strong,true,true,304,0,true,304,200,yes,6381438,,identity,7947,revalidates
+ebay.com,commerce,/,https://www.ebay.com/,1,403,none,none,,,,,,,,,,,,1740,not-testable-http-403
+ebay.com,commerce,/robots.txt,https://www.ebay.com/robots.txt,1,200,none,none,,true,,,,,200,,,,identity,24164,no-validator
+etsy.com,commerce,/,https://www.etsy.com/,1,403,none,none,,,,,,,,,,,,776,not-testable-http-403
+etsy.com,commerce,/robots.txt,https://www.etsy.com/robots.txt,1,200,none,none,,false,,,,,200,,,"private, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",gzip,55534,no-validator
+walmart.com,commerce,/,https://www.walmart.com/,1,200,none,none,,true,,,,,200,,,"max-age=0, no-cache, no-store",gzip,410616,no-validator
+walmart.com,commerce,/robots.txt,https://www.walmart.com/robots.txt,1,200,last-modified,none,,true,,,,304,200,yes,6131631,"max-age=0, no-cache, no-store",gzip,3479,revalidates
+target.com,commerce,/,https://www.target.com/,1,200,etag,weak,false,false,200,450116,,,200,,,"private, no-cache",gzip,450153,validator-ignored
+target.com,commerce,/robots.txt,https://www.target.com/robots.txt,1,200,etag+last-modified,strong,true,true,304,0,true,304,200,yes,4249516,no-cache,identity,3226,revalidates
+bestbuy.com,commerce,/,https://www.bestbuy.com/,1,200,none,none,,false,,,,,200,,,"max-age=0, no-cache, no-store",br,643656,no-validator
+bestbuy.com,commerce,/robots.txt,https://www.bestbuy.com/robots.txt,1,200,etag+last-modified,strong,true,true,200,15266,,304,200,yes,4068925,max-age=20389,br,15266,304-on-last-modified-only
+nike.com,commerce,/,https://www.nike.com/,1,200,etag,strong,true,false,200,1069544,,,200,,,max-age=472,gzip,1069544,validator-ignored
+nike.com,commerce,/robots.txt,https://www.nike.com/robots.txt,1,200,etag+last-modified,strong,true,true,200,3503,,304,200,yes,7039583,max-age=16584,gzip,3503,304-on-last-modified-only
+apple.com,commerce,/,https://www.apple.com/,1,200,none,none,,true,,,,,200,,,max-age=0,gzip,252085,no-validator
+apple.com,commerce,/robots.txt,https://www.apple.com/robots.txt,1,200,last-modified,none,,true,,,,304,200,yes,3463401,max-age=313,gzip,1158,revalidates
+airbnb.com,commerce,/,https://www.airbnb.com/,1,200,none,none,,false,,,,,200,,,"no-store, max-age=0, private, must-revalidate",br,1184947,no-validator
+airbnb.com,commerce,/robots.txt,https://www.airbnb.com/robots.txt,1,200,etag,weak,true,true,200,21260,,,200,,,"max-age=86400, stale-if-error=3600, stale-while-revalidate=3600, public",br,21260,validator-ignored
+booking.com,commerce,/,https://www.booking.com/,1,202,none,none,,,,,,,,,,,,8859,not-testable-http-202
+booking.com,commerce,/robots.txt,https://booking.com/robots.txt,0,200,etag+last-modified,weak,true,true,304,0,true,304,200,yes,74339,"max-age=3600, public",gzip,40121,revalidates
+tripadvisor.com,commerce,/,https://www.tripadvisor.com/,1,403,none,none,,,,,,,,,,,,778,not-testable-http-403
+tripadvisor.com,commerce,/robots.txt,https://www.tripadvisor.com/robots.txt,1,200,none,none,,true,,,,,200,,,"no-store, must-revalidate",br,22443,no-validator
+yelp.com,commerce,/,https://www.yelp.com/,1,403,none,none,,,,,,,,,,,,779,not-testable-http-403
+yelp.com,commerce,/robots.txt,https://www.yelp.com/robots.txt,1,200,none,none,,true,,,,,200,,,"max-age=0, no-store, private, no-transform",br,13317,no-validator
+zillow.com,commerce,/,https://www.zillow.com/,1,403,none,none,,,,,,,,,,,,5776,not-testable-http-403
+zillow.com,commerce,/robots.txt,https://www.zillow.com/robots.txt,1,200,etag+last-modified,weak,true,true,304,0,true,304,200,yes,4688243,,gzip,19203,revalidates
+indeed.com,commerce,/,https://indeed.com/,0,403,none,none,,,,,,,,,,,,27564,not-testable-http-403
+indeed.com,commerce,/robots.txt,https://www.indeed.com/robots.txt,1,200,none,none,,true,,,,,200,,,,br,13134,no-validator
+glassdoor.com,commerce,/,https://glassdoor.com/,0,403,none,none,,,,,,,,,,,,11636,not-testable-http-403
+glassdoor.com,commerce,/robots.txt,https://www.glassdoor.com/robots.txt,1,200,last-modified,none,,true,,,,304,200,yes,0,"public, max-age=900",gzip,6338,revalidates
+g2.com,commerce,/,https://www.g2.com/,1,403,none,none,,,,,,,,,,,,1883,not-testable-http-403
+g2.com,commerce,/robots.txt,https://www.g2.com/robots.txt,1,200,etag,weak,true,true,304,0,true,,200,,,"public, max-age=31536000",gzip,7377,revalidates
+capterra.com,commerce,/,https://www.capterra.com/,1,403,none,none,,,,,,,,,,,,6047,not-testable-http-403
+capterra.com,commerce,/robots.txt,https://www.capterra.com/robots.txt,1,200,etag+last-modified,weak,true,true,304,0,true,304,200,yes,63528,"public, max-age=0, must-revalidate",br,1548,revalidates
+producthunt.com,commerce,/,https://producthunt.com/,0,403,none,none,,,,,,,,,,,,5662,not-testable-http-403
+producthunt.com,commerce,/robots.txt,https://www.producthunt.com/robots.txt,1,200,etag+last-modified,weak,true,true,304,0,true,304,200,yes,3337999,"public, max-age=86400",br,1503,revalidates
+udemy.com,commerce,/,https://udemy.com/,0,403,none,none,,,,,,,,,,,,5671,not-testable-http-403
+udemy.com,commerce,/robots.txt,https://udemy.com/robots.txt,0,403,none,none,,,,,,,,,,,,5710,not-testable-http-403
+coursera.org,commerce,/,https://www.coursera.org/,1,200,etag,weak,false,false,200,801036,,,200,,,"private, no-cache, no-store, must-revalidate, max-age=0",gzip,801036,validator-ignored
+coursera.org,commerce,/robots.txt,https://www.coursera.org/robots.txt,1,200,etag+last-modified,strong,true,true,304,0,true,304,200,yes,5658202,"private, no-cache, no-store, must-revalidate, max-age=0",gzip,5345,revalidates
+react.dev,oss-docs,/,https://react.dev/,0,200,etag,weak,true,true,304,0,true,,200,,,"public, max-age=0, must-revalidate",br,252513,revalidates
+react.dev,oss-docs,/robots.txt,https://react.dev/robots.txt,0,200,etag+last-modified,strong,true,true,304,0,true,304,200,yes,101974,"public, max-age=0, must-revalidate",identity,24,revalidates
+vuejs.org,oss-docs,/,https://vuejs.org/,0,200,etag,weak,true,true,304,0,true,,200,,,"public,max-age=0,must-revalidate",br,83785,revalidates
+vuejs.org,oss-docs,/robots.txt,https://vuejs.org/robots.txt,0,200,etag,strong,true,true,304,0,true,,200,,,"public,max-age=0,must-revalidate",identity,119,revalidates
+svelte.dev,oss-docs,/,https://svelte.dev/,0,200,etag+last-modified,weak,true,true,304,0,true,304,200,yes,10837,"public, max-age=0, must-revalidate",br,91664,revalidates
+svelte.dev,oss-docs,/robots.txt,https://svelte.dev/robots.txt,0,200,etag+last-modified,strong,true,true,304,0,true,304,200,yes,10737,"public, max-age=0, must-revalidate",identity,79,revalidates
+python.org,oss-docs,/,https://www.python.org/,1,200,none,none,,true,,,,,200,,,,gzip,52824,no-validator
+python.org,oss-docs,/robots.txt,https://www.python.org/robots.txt,1,200,none,none,,true,,,,,200,,,,gzip,537,no-validator
+rust-lang.org,oss-docs,/,https://rust-lang.org/,0,200,etag+last-modified,weak,true,true,304,0,true,304,200,yes,18554,max-age=600,gzip,18595,revalidates
+rust-lang.org,oss-docs,/robots.txt,https://rust-lang.org/robots.txt,0,404,none,none,,,,,,,,,,,,9297,not-testable-http-404
+go.dev,oss-docs,/,https://go.dev/,0,200,none,none,,true,,,,,200,,,,gzip,63611,no-validator
+go.dev,oss-docs,/robots.txt,https://go.dev/robots.txt,0,200,none,none,,true,,,,,200,,,,gzip,23,no-validator
+nodejs.org,oss-docs,/,https://nodejs.org/en,1,200,none,none,,true,,,,,200,,,"public, max-age=0, must-revalidate",br,541124,no-validator
+nodejs.org,oss-docs,/robots.txt,https://nodejs.org/robots.txt,0,200,etag+last-modified,weak,true,true,304,0,true,304,200,yes,91344,"public, max-age=0, must-revalidate",br,199,revalidates
+typescriptlang.org,oss-docs,/,https://www.typescriptlang.org/,1,200,etag+last-modified,weak,true,true,304,0,true,304,200,yes,64756,max-age=600,gzip,261781,revalidates
+typescriptlang.org,oss-docs,/robots.txt,https://www.typescriptlang.org/robots.txt,1,404,none,none,,,,,,,,,,,,9379,not-testable-http-404
+postgresql.org,oss-docs,/,https://www.postgresql.org/,1,200,none,none,,true,,,,,200,,,,gzip,25263,no-validator
+postgresql.org,oss-docs,/robots.txt,https://www.postgresql.org/robots.txt,1,200,none,none,,true,,,,,200,,,,gzip,273,no-validator
+redis.io,oss-docs,/,https://redis.io/,0,200,none,none,,true,,,,,200,,,"public, max-age=14400",gzip,494351,no-validator
+redis.io,oss-docs,/robots.txt,https://redis.io/robots.txt,0,200,last-modified,none,,true,,,,200,200,yes,0,"public, max-age=14400",br,559,validator-ignored
+kubernetes.io,oss-docs,/,https://kubernetes.io/,0,200,etag,weak,true,true,304,0,true,,200,,,"public,max-age=0,must-revalidate",br,40517,revalidates
+kubernetes.io,oss-docs,/robots.txt,https://kubernetes.io/robots.txt,0,200,etag,strong,true,true,304,0,true,,200,,,"public,max-age=0,must-revalidate",identity,148,revalidates
+nginx.org,oss-docs,/,https://nginx.org/,0,200,etag+last-modified,strong,true,true,304,0,true,304,200,yes,580170,,gzip,7682,revalidates
+nginx.org,oss-docs,/robots.txt,https://nginx.org/robots.txt,0,200,etag+last-modified,strong,true,true,304,0,true,304,200,yes,438879741,,identity,72,revalidates
+wordpress.org,oss-docs,/,https://wordpress.org/,0,200,none,none,,true,,,,,200,,,,br,183001,no-validator
+wordpress.org,oss-docs,/robots.txt,https://wordpress.org/robots.txt,0,200,none,none,,true,,,,,200,,,,br,977,no-validator
+drupal.org,oss-docs,/,https://www.drupal.org/,1,200,etag+last-modified,strong,true,true,304,0,true,304,200,yes,3479,"max-age=3600, public",gzip,82082,revalidates
+drupal.org,oss-docs,/robots.txt,https://www.drupal.org/robots.txt,1,200,etag+last-modified,strong,true,true,304,0,true,304,200,yes,63202,,gzip,2568,revalidates
+vite.dev,oss-docs,/,https://vite.dev/,0,200,etag,weak,true,true,304,0,true,,200,,,"public,max-age=0,must-revalidate",br,62436,revalidates
+vite.dev,oss-docs,/robots.txt,https://vite.dev/robots.txt,0,404,none,none,,,,,,,,,,,,1814,not-testable-http-404
+vitest.dev,oss-docs,/,https://vitest.dev/,0,200,etag,weak,true,true,304,0,true,,200,,,"public,max-age=0,must-revalidate",br,36665,revalidates
+vitest.dev,oss-docs,/robots.txt,https://vitest.dev/robots.txt,0,200,etag,strong,true,true,304,0,true,,200,,,"public,max-age=0,must-revalidate",identity,23,revalidates
+playwright.dev,oss-docs,/,https://playwright.dev/,0,200,etag+last-modified,weak,true,true,304,0,true,304,200,yes,25024,max-age=600,gzip,20701,revalidates
+playwright.dev,oss-docs,/robots.txt,https://playwright.dev/robots.txt,0,200,etag+last-modified,weak,true,true,304,0,true,304,200,yes,25024,max-age=600,gzip,455,revalidates
+prisma.io,oss-docs,/,https://www.prisma.io/,1,200,etag,weak,true,true,304,0,true,,200,,,"public, max-age=0, must-revalidate",br,578739,revalidates
+prisma.io,oss-docs,/robots.txt,https://www.prisma.io/robots.txt,1,200,etag+last-modified,strong,true,true,304,0,true,304,200,yes,57169,"public, max-age=0, must-revalidate",identity,368,revalidates
+orm.drizzle.team,oss-docs,/,https://orm.drizzle.team/,0,200,none,none,,true,,,,,200,,,"public, max-age=0, must-revalidate",br,439635,no-validator
+orm.drizzle.team,oss-docs,/robots.txt,https://orm.drizzle.team/robots.txt,0,200,etag,weak,true,true,304,0,true,,200,,,"public, max-age=0, must-revalidate",br,75,revalidates
+bun.sh,oss-docs,/,https://bun.sh/,0,200,last-modified,none,,true,,,,304,200,yes,84015,"public, max-age=0, must-revalidate",br,266231,revalidates
+bun.sh,oss-docs,/robots.txt,https://bun.sh/robots.txt,0,200,etag+last-modified,strong,true,true,304,0,true,304,200,yes,6366229,"public, max-age=43200, must-revalidate",identity,40,revalidates

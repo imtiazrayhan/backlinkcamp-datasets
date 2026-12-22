@@ -1,0 +1,121 @@
+domain,cohort,html_status,html_content_signal,md_status,md_is_markdown,md_content_signal,robots_status,robots_signal_count,robots_content_signal,robots_ai_train,robots_search,robots_ai_input,robots_has_usage_ai_training,blocked_bots,malformed,conflicts,outcome
+openai.com,ai-dev,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+anthropic.com,ai-dev,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+github.com,ai-dev,200,,406,false,,200,0,,,,,false,,,,no-content-signal
+cloudflare.com,ai-dev,200,,200,true,"ai-train=yes, search=yes, ai-input=yes",200,1,"cohere-ai: ai-train=yes, search=yes, ai-input=yes",yes,yes,yes,false,,,,content-signal-valid
+vercel.com,ai-dev,200,,200,true,,200,0,,,,,false,,,,no-content-signal
+stripe.com,ai-dev,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+supabase.com,ai-dev,200,,200,true,,200,1,"*: ai-train=yes, search=yes, ai-input=yes",yes,yes,yes,false,,,,content-signal-valid
+astro.build,ai-dev,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+nextjs.org,ai-dev,200,,200,true,,404,0,,,,,false,,,,no-content-signal
+huggingface.co,ai-dev,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+linear.app,ai-dev,200,,200,true,,200,0,,,,,false,,,,no-content-signal
+figma.com,ai-dev,200,,200,false,,200,0,,,,,false,claude-searchbot;claudebot;gptbot;oai-searchbot;perplexitybot,,,no-content-signal
+notion.so,ai-dev,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+datadoghq.com,ai-dev,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+mongodb.com,ai-dev,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+docker.com,ai-dev,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+shopify.dev,ai-dev,200,,200,true,,200,0,,,,,false,,,,no-content-signal
+developer.mozilla.org,ai-dev,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+tailwindcss.com,ai-dev,200,,200,false,,404,0,,,,,false,,,,no-content-signal
+cursor.com,ai-dev,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+hubspot.com,saas,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+ahrefs.com,saas,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+semrush.com,saas,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+moz.com,saas,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+sparktoro.com,saas,200,,200,true,"ai-train=yes, search=yes, ai-input=yes",200,1,"*: ai-train=yes, search=yes, ai-input=yes",yes,yes,yes,false,,,,content-signal-valid
+webflow.com,saas,200,,200,false,,200,1,"*: ai-train=yes, search=yes, ai-input=yes",yes,yes,yes,false,,,,content-signal-valid
+framer.com,saas,200,,200,true,,200,0,,,,,false,,,,no-content-signal
+mailchimp.com,saas,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+intercom.com,saas,200,,200,true,,200,1,"*: ai-train=yes, ai-input=yes, search=yes",yes,yes,yes,false,,,,content-signal-valid
+zendesk.com,saas,200,,200,true,"ai-train=yes, search=yes, ai-input=yes",200,0,,,,,false,,,,content-signal-valid
+asana.com,saas,200,,200,true,,200,0,,,,,false,,,,no-content-signal
+atlassian.com,saas,200,,200,true,,200,0,,,,,false,,,,no-content-signal
+slack.com,saas,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+dropbox.com,saas,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+zapier.com,saas,200,,200,true,"ai-train=yes, search=yes, ai-input=yes",200,1,"gptbot+oai-searchbot+chatgpt-user+claudebot+claude-user+claude-searchbot+google-extended+perplexitybot+duckassistbot: ai-train=yes, search=yes, ai-input=yes",yes,yes,yes,false,,,,content-signal-valid
+airtable.com,saas,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+canva.com,saas,200,,200,false,,200,0,,,,,false,claudebot;gptbot,,,no-content-signal
+posthog.com,saas,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+sentry.io,saas,200,,200,true,,200,1,"*: search=yes, ai-input=yes, ai-train=yes",yes,yes,yes,false,,,,content-signal-valid
+resend.com,saas,200,,200,true,,200,1,"*: ai-train=yes, search=yes, ai-input=yes",yes,yes,yes,false,,,,content-signal-valid
+nytimes.com,news,403,,403,false,,200,0,,,,,false,claude-searchbot;claudebot;gptbot;oai-searchbot;perplexitybot,,,no-content-signal
+theguardian.com,news,200,,200,false,,200,0,,,,,false,claude-searchbot;claudebot;perplexitybot,,,no-content-signal
+bbc.com,news,200,,200,false,,200,0,,,,,false,claude-searchbot;claudebot;gptbot;oai-searchbot;perplexitybot,,,no-content-signal
+reuters.com,news,401,,401,false,,200,0,,,,,false,,,,no-content-signal
+apnews.com,news,403,,403,false,,200,0,,,,,false,claude-searchbot;claudebot;gptbot;perplexitybot,,,no-content-signal
+washingtonpost.com,news,error:ERR_HTTP2_STREAM_ERROR,,error:ERR_HTTP2_STREAM_ERROR,false,,200,0,,,,,false,claudebot;perplexitybot,,,no-content-signal
+bloomberg.com,news,403,,403,false,,200,0,,,,,false,claude-searchbot;claudebot;gptbot;oai-searchbot;perplexitybot,,,no-content-signal
+forbes.com,news,403,,403,false,,200,0,,,,,false,claudebot;gptbot;perplexitybot,,,no-content-signal
+techcrunch.com,news,200,,200,false,,200,0,,,,,false,claudebot;gptbot,,,no-content-signal
+theverge.com,news,200,,200,false,,200,0,,,,,false,claude-searchbot;claudebot;perplexitybot,,,no-content-signal
+wired.com,news,200,,200,false,,200,0,,,,,false,claude-searchbot;claudebot;perplexitybot,,,no-content-signal
+arstechnica.com,news,200,,200,false,,200,0,,,,,false,claude-searchbot;claudebot;perplexitybot,,,no-content-signal
+cnn.com,news,200,,200,false,,200,0,,,,,false,claude-searchbot;claudebot;gptbot;oai-searchbot;perplexitybot,,,no-content-signal
+npr.org,news,error:ERR_HTTP2_STREAM_ERROR,,error:ERR_HTTP2_STREAM_ERROR,false,,error:ERR_HTTP2_STREAM_ERROR,0,,,,,false,,,,not-testable-http-ERR_HTTP2_STREAM_ERROR
+economist.com,news,403,,403,false,,200,1,"*: search=yes,ai-train=no,use=reference",no,yes,,false,claudebot;gptbot,use=reference,,malformed-content-signal
+ft.com,news,403,,403,false,,200,0,,,,,false,claudebot;perplexitybot,,,no-content-signal
+axios.com,news,403,,403,false,,200,0,,,,,false,,,,no-content-signal
+substack.com,news,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+medium.com,news,200,,200,false,,200,0,,,,,false,claudebot;gptbot,,,no-content-signal
+businessinsider.com,news,200,,200,false,,200,0,,,,,false,claudebot,,,no-content-signal
+wikipedia.org,knowledge,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+reddit.com,knowledge,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+stackoverflow.com,knowledge,403,,403,false,,418,0,,,,,false,,,,not-testable-http-403
+quora.com,knowledge,403,,403,false,,200,0,,,,,false,claude-searchbot;claudebot;gptbot;oai-searchbot;perplexitybot,,,no-content-signal
+britannica.com,knowledge,403,,403,false,,200,0,,,,,false,,,,no-content-signal
+wikihow.com,knowledge,200,,200,false,,200,0,,,,,true,claude-searchbot;claudebot;gptbot;oai-searchbot;perplexitybot,,,no-content-signal
+imdb.com,knowledge,202,,202,false,,200,0,,,,,true,,,,no-content-signal
+goodreads.com,knowledge,200,,200,false,,200,0,,,,,false,gptbot,,,no-content-signal
+arxiv.org,knowledge,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+nature.com,knowledge,200,,406,false,,200,0,,,,,false,claudebot;gptbot;perplexitybot,,,no-content-signal
+nih.gov,knowledge,403,,403,false,,403,0,,,,,false,,,,not-testable-http-403
+cdc.gov,knowledge,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+nasa.gov,knowledge,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+w3.org,knowledge,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+web.dev,knowledge,200,,200,true,,200,0,,,,,false,,,,no-content-signal
+searchengineland.com,knowledge,403,,403,false,,403,0,,,,,false,,,,not-testable-http-403
+searchenginejournal.com,knowledge,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+backlinko.com,knowledge,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+yoast.com,knowledge,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+developers.google.com,knowledge,200,,200,true,,200,0,,,,,false,,,,no-content-signal
+amazon.com,commerce,200,,200,false,,200,0,,,,,false,claude-searchbot;claudebot;gptbot;oai-searchbot;perplexitybot,,,no-content-signal
+ebay.com,commerce,403,,403,false,,200,0,,,,,false,claudebot;gptbot;perplexitybot,,,no-content-signal
+etsy.com,commerce,403,,403,false,,200,0,,,,,false,,,,no-content-signal
+walmart.com,commerce,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+target.com,commerce,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+bestbuy.com,commerce,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+nike.com,commerce,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+apple.com,commerce,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+airbnb.com,commerce,200,,200,false,,200,0,,,,,false,claudebot;gptbot,,,no-content-signal
+booking.com,commerce,202,,202,false,,200,0,,,,,false,,,,no-content-signal
+tripadvisor.com,commerce,403,,403,false,,200,0,,,,,false,claudebot;gptbot,,,no-content-signal
+yelp.com,commerce,403,,403,false,,200,0,,,,,false,claude-searchbot;claudebot;gptbot;oai-searchbot;perplexitybot,,,no-content-signal
+zillow.com,commerce,403,,403,false,,200,0,,,,,false,,,,no-content-signal
+indeed.com,commerce,403,,403,false,,200,0,,,,,false,,,,no-content-signal
+glassdoor.com,commerce,403,,200,false,,200,0,,,,,false,claudebot;gptbot,,,no-content-signal
+g2.com,commerce,403,,403,false,,200,0,,,,,false,,,,no-content-signal
+capterra.com,commerce,200,,403,false,,200,0,,,,,false,,,,no-content-signal
+producthunt.com,commerce,403,,403,false,,200,0,,,,,false,,,,no-content-signal
+udemy.com,commerce,200,,200,true,"ai-train=yes, search=yes, ai-input=yes",403,0,,,,,false,,,,content-signal-valid
+coursera.org,commerce,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+react.dev,oss-docs,200,,404,false,,200,0,,,,,false,,,,no-content-signal
+vuejs.org,oss-docs,200,,200,false,,200,1,"*: search=yes, ai-train=yes, ai-input=yes",yes,yes,yes,false,,,,content-signal-valid
+svelte.dev,oss-docs,200,,200,false,,200,1,"*: search=yes, ai-input=yes, ai-train=yes",yes,yes,yes,false,,,,content-signal-valid
+python.org,oss-docs,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+rust-lang.org,oss-docs,200,,200,false,,404,0,,,,,false,,,,no-content-signal
+go.dev,oss-docs,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+nodejs.org,oss-docs,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+typescriptlang.org,oss-docs,200,,200,false,,404,0,,,,,false,,,,no-content-signal
+postgresql.org,oss-docs,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+redis.io,oss-docs,200,,200,true,,200,1,"*: search=yes, ai-input=yes, ai-train=yes",yes,yes,yes,false,,,,content-signal-valid
+kubernetes.io,oss-docs,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+nginx.org,oss-docs,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+wordpress.org,oss-docs,200,,200,true,,200,0,,,,,false,,,,no-content-signal
+drupal.org,oss-docs,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+vite.dev,oss-docs,200,,200,false,,404,0,,,,,false,,,,no-content-signal
+vitest.dev,oss-docs,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+playwright.dev,oss-docs,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+prisma.io,oss-docs,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+orm.drizzle.team,oss-docs,200,,200,false,,200,0,,,,,false,,,,no-content-signal
+bun.sh,oss-docs,200,,200,false,,200,0,,,,,false,,,,no-content-signal

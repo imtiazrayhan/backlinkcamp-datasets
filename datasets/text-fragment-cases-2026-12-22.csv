@@ -1,0 +1,13 @@
+case_id,fragment,expected_element,scroll_y,target_top_px,scrolled_to_expected,scrolled_at_all,static_html_matches,hash_after_nav,note
+exact-phrase,#:~:text=Alpha%20beta%20gamma%20delta,lead,0,56,true,false,1,,Exact single-block phrase
+case-insensitive,#:~:text=alpha%20BETA%20gamma%20DELTA,lead,0,56,true,false,1,,Mixed case match
+prefix-suffix,"#:~:text=Intro%20word%20before-,Shared%20target%20phrase,-trailing%20context%20cue",ctx-target,1455,357,true,true,1,,Cross-block prefix & suffix disambiguation
+range-cross-block,"#:~:text=First%20boundary%20starts%20here,second%20boundary%20ends%20here",range-a,1255,357,true,true,1,,"textStart,textEnd across two <p> blocks"
+term-crosses-block,#:~:text=continues%20until%20the%20second,range-a,0,1612,false,false,1,,Single textStart spanning two <p> blocks
+duplicate-no-context,#:~:text=Duplicate%20sentence%20appears%20right%20here,first-dup,0,1572,false,false,2,,Duplicate phrase resolves to first match (lead)
+toc-heading-collision,#:~:text=Pricing%20Policy,pricing,0,1516,false,false,2,,H2 text repeated in top TOC link
+encoded-hyphen,#:~:text=seat%2Dmonth,hyphen-case,1335,357,true,true,1,,Hyphen encoded as %2D inside textStart
+data-nosnippet-target,#:~:text=Protected%20billing%20clause,data-ns,1375,357,true,true,1,,Element carrying data-nosnippet
+display-none-target,#:~:text=Secret%20hidden%20text,disp-none,0,0,false,false,1,,Element hidden with CSS display:none
+js-delayed-300ms,#:~:text=Delayed%20JS%20rendered%20phrase,js-mount,0,1932,false,false,0,,Text inserted 300ms after load via JS
+fragment-id-plus-text,#pricing:~:text=Pricing%20Policy,pricing,0,1516,false,false,2,#pricing,Traditional #id combined with :~:text=
